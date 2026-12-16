@@ -26,8 +26,8 @@ To write a Java program to collect the user's name, age, and email address using
  ```
 /*
 Program to implement a File Handling using Java
-Developed by: Chiiradeep R
-RegisterNumber: 212224240028
+Developed by: D Nitish Adavan
+RegisterNumber: 212224240107
 
 import java.io.*;
 import java.util.Scanner;
