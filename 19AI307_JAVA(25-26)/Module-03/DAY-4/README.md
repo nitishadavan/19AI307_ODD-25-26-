@@ -40,8 +40,8 @@ To write a Java program using an interface named WeatherBot that is implemented 
  ```
 /*
 Program to implement a Interface using Java
-Developed by: Chiiradeep R
-RegisterNumber: 212224240028
+Developed by: D Nitish Adavan
+RegisterNumber: 212224240107
 
 import java.util.Scanner;
 interface WeatherBot {
