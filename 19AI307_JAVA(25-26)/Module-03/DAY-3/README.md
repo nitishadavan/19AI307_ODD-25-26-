@@ -41,8 +41,8 @@ To write a Java program using an abstract class GameScore and implement the fina
  ```
 /*
 Program to implement a Abstraction using Java
-Developed by: Chiiradeep R
-RegisterNumber: 212224240028
+Developed by: D Nitish Adavan
+RegisterNumber: 212224240107
 
 import java.util.Scanner;
 abstract class GameScore {
