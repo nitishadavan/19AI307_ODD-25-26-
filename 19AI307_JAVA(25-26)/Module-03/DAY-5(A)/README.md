@@ -29,8 +29,8 @@ To write a Java program to create an inner class inside an outer class and acces
  ```
 /*
 Program to implement a InnerClass using Java
-Developed by:  Chiiradeep R 
-RegisterNumber: 212224240028
+Developed by:  D Nitish Adavan 
+RegisterNumber: 212224240107
 
 import java.util.Scanner;
 class Outer {
