@@ -42,8 +42,8 @@ To implement the Observer Design Pattern in Java, where a Channel acts as a Subj
  ```java
 
 Program to implement a SOLID Principles in Java Program
-Developed by: Chiiradeep R
-RegisterNumber: 212224240028
+Developed by: D Nitish Adavan
+RegisterNumber: 212224240107
 
 import java.util.*;
 interface Observer {
