@@ -25,8 +25,8 @@ To write a Java program to create a class named Counter with a static integer va
  ```java
 /*
 Program to implement a Access Modifiers using Java
-Developed by: Chiiradeep R
-RegisterNumber: 212224240028
+Developed by: D Nitish Adavan
+RegisterNumber: 212224240107
 
 import java.util.Scanner;
 class Counter {
