@@ -27,8 +27,8 @@ To write a Java program using a Thread Pool and ExecutorService to calculate and
  ```
 /*
 Program to implement a Synchronization concept using Java
-Developed by: Chiiradeep R
-RegisterNumber: 212224240028
+Developed by: D Nitish Adavan
+RegisterNumber: 212224240107
 
 import java.util.Scanner;
 import java.util.concurrent.*;
