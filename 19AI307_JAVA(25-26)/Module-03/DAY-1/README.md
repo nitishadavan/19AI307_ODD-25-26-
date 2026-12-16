@@ -42,8 +42,8 @@ To write a Java program using inheritance and method overriding to calculate the
  ```java
 /*
 Program to implement a Inheritance and Aggregation using Java
-Developed by: Chiiradeep R
-RegisterNumber: 212224240028
+Developed by: D Nitish Adavan
+RegisterNumber: 212224240107
 
 import java.util.Scanner;
 import java.text.DecimalFormat;
