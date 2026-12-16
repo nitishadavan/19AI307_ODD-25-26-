@@ -35,8 +35,8 @@ To write a Java program to calculate the area of different geometric shapes such
  ```
 /*
 Program to implement a Polymorphism using Java
-Developed by:  Chiiradeep R
-RegisterNumber: 212224240028
+Developed by:  D Nitish Adavan
+RegisterNumber: 212224240107
 
 import java.util.Scanner;
 class AreaCalculator {
