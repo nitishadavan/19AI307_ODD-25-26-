@@ -31,8 +31,8 @@ To write a Java program to set the name of the current thread using user input a
  ```
 /*
 Program to implement a Thread Priority Concept using Java
-Developed by: Chiiradeep R
-RegisterNumber: 212224240028
+Developed by: D Nitish Adavan
+RegisterNumber: 212224240107
 
 import java.util.Scanner;
 public class Main {
