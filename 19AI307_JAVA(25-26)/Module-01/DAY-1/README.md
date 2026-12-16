@@ -37,8 +37,8 @@ To learn java basics, can you teach her the different types of datatypes in java
  ```java
 /*
 Program to implement variables and Operators using Java
-Developed by: Chiiradeep R
-RegisterNumber: 212224240228
+Developed by: D Nitish Adavan
+RegisterNumber: 212224240107
 
 import java.util.Scanner;
 
