@@ -23,8 +23,8 @@ To write a Java program to read user input from the keyboard using InputStreamRe
  ```
 /*
 Program to implement a InputStreamReader using Java
-Developed by:  Chiiradeep R
-RegisterNumber: 212224240028
+Developed by:  D Nitish Adavan
+RegisterNumber: 212224240107
 
  import java.io.BufferedReader;
 import java.io.IOException;
