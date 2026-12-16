@@ -28,8 +28,8 @@ To write a Java program with one static method and one non-static method and cal
  ```java
 /*
 Program to implement a Methods using Java
-Developed by: Chiiradeep R
-RegisterNumber: 212224240028
+Developed by: D Nitish Adavan
+RegisterNumber: 212224240107
 
 public class Main{
     public static void staticMethod(){
